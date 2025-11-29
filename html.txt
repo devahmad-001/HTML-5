@@ -1,0 +1,68 @@
+HTML is not the case senstive language but we always ise the lowercase tag names
+
+But Javascript is a case senstive language 
+
+starting tag or ending tag 
+
+opening tag closing tag 
+
+new folder key clr+shift+n
+
+for change the theme of  vs code we use 
+clr+k+t
+
+for copy of line on the vs code we use the 
+alt+shift+arrowdown
+
+structure of the body
+
+<body>
+
+<header>
+
+<nav>/<nav>
+
+</header>
+
+<main></main>
+
+<footer></footer>
+
+</body>
+
+
+
+absolute URL : if goes to another website 
+relative URL : within the webpage or project 
+
+
+
+
+for under line we use the u 
+for bold we use the b 
+for italic we use the i
+
+
+block level element ka under kabhi bhi block level element use nahi kare gaa
+
+
+if we use the span on same line no space will be add but if we use span to next line one space will be add to the content 
+
+empty elements have no content or closing or ending tags like hr br img etc,.in HTML 
+
+for copy right we use the symbol &copy; 
+
+IDE stands for the Intregrated Development 
+environment 
+
+
+
+if we use the target _blank attribute 
+in the a tag URL goes to another tab 
+
+
+The word semantic means relating to meaning
+so semantic elements are those which have some 
+meaning like br,input,hr,b,i
+non semantic elements such as the div,span
+
